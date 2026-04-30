@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sightseeing Attractions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        
+        .attractions {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        .attraction {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            width: 300px;
+        }
+        
+        .attraction img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+        
+        .attraction h2 {
+            color: #2c3e50;
+            margin-top: 0;
+        }
+        
+        .attraction p {
+            color: #555;
+            line-height: 1.6;
+        }
+        
+        .attraction a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        .attraction a:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Popular Sightseeing Attractions</h1>
+        
+        <div class="attractions">
+            <!-- Attraction 1 -->
+            <div class="attraction">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/D%C3%BCsseldorf_%28DE%29%2C_Rheinturm_und_Landtag_--_2023_--_0066.jpg/250px-D%C3%BCsseldorf_%28DE%29%2C_Rheinturm_und_Landtag_--_2023_--_0066.jpg" alt="Rheinturm">
+                <h2>Rheinturm</h2>
+                <p>
+                    Located in Düsseldorf, Germany, the Rheinturm is an iconic telecommunications tower.
+Built in 1982, it stands 240.5 meters tall and offers stunning panoramic views of the city and the Rhine River from its observation deck.
+                </p>
+                <a href="#" target="_blank">Learn More</a>
+            </div>
+            
+            <!-- Attraction 2 -->
+            <div class="attraction">
+                <img src="https://www.mrduesseldorf.de/wp-content/uploads/2024/05/Immermannstrasse-1-scaled.jpg" alt="Little Tokyo">
+                <h2>Little Tokyo</h2>
+                <p>
+                    Little Tokyo in Düsseldorf is a vibrant district around Immermannstraße, known for its Japanese restaurants, shops, and culture—like a small piece of Japan in the city.
+                </p>
+                <a href="#" target="_blank">Learn More</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
